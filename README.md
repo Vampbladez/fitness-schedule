@@ -29,3 +29,6 @@ Next.js (App Router), TypeScript, Tailwind CSS.
 - Состояние на `useState`: экран один, Zustand не нужен.
 - После записи и отмены состояние обновляется из ответа API, без повторной загрузки всего расписания.
 - Данные фейкового API хранятся в памяти, после перезагрузки страницы они сбрасываются.
+
+
+Деплой сделала на GitHub Pages: https://vampbladez.github.io/fitness-schedule/
